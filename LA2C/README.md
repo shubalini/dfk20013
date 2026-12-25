@@ -1,7 +1,7 @@
 # Info JTMK — pelan laman web
 
-- Nama:Darshan 
-- No. pendaftaran:10DIT26F1202
+- Nama:Shubalini
+- No. pendaftaran:10DIT26F1705
 - Tema: Info JTMK (Jabatan Teknologi Maklumat & Komunikasi, Politeknik Seberang Perai)
 
 ## Halaman
